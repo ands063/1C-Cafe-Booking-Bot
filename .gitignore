@@ -1,0 +1,30 @@
+# Service files for 1C:Enterprise 8
+###################################
+*.log
+*.elf
+*.pfl
+*.cfu
+*.dt
+*.epf
+*.erf
+*.cgr
+*.mxl
+*.grs
+*.st
+*.geo
+*.cdn
+
+# Backup files
+*.bak
+*.tib
+
+# V8 buil-in user data
+/v8_*.1CD
+/1Cv8.1CL
+
+# Personal user settings
+/1cv8conn.pfl
+/1cv8strt.pfl
+/def.usr
+/users.usr
+/ibases.v8i
