@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаГоризонтальная" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа горизонтальная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа горизонтальная</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаГоризонтальнаяРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСвободныеСтолики" id="46">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свободные столики</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа свободные столики</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаСвободныеСтоликиРасширеннаяПодсказка" id="47"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="103">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="104"/>
+							<ChildItems>
+								<Button name="СоздатьБронь" id="101">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СоздатьБронь</CommandName>
+									<ExtendedTooltip name="СоздатьБроньРасширеннаяПодсказка" id="102"/>
+								</Button>
+								<Button name="ПосадитьГостяБезБрони" id="99">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПосадитьГостяБезБрони</CommandName>
+									<ExtendedTooltip name="ПосадитьГостяБезБрониРасширеннаяПодсказка" id="100"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="СвободныеСтолики" id="52">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>СвободныеСтолики</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СвободныеСтоликиКонтекстноеМеню" id="53"/>
+							<AutoCommandBar name="СвободныеСтоликиКоманднаяПанель" id="54"/>
+							<ExtendedTooltip name="СвободныеСтоликиРасширеннаяПодсказка" id="55"/>
+							<SearchStringAddition name="СвободныеСтоликиСтрокаПоиска" id="56">
+								<AdditionSource>
+									<Item>СвободныеСтолики</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СвободныеСтоликиСтрокаПоискаКонтекстноеМеню" id="57"/>
+								<ExtendedTooltip name="СвободныеСтоликиСтрокаПоискаРасширеннаяПодсказка" id="58"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СвободныеСтоликиСостояниеПросмотра" id="59">
+								<AdditionSource>
+									<Item>СвободныеСтолики</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СвободныеСтоликиСостояниеПросмотраКонтекстноеМеню" id="60"/>
+								<ExtendedTooltip name="СвободныеСтоликиСостояниеПросмотраРасширеннаяПодсказка" id="61"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СвободныеСтоликиУправлениеПоиском" id="62">
+								<AdditionSource>
+									<Item>СвободныеСтолики</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СвободныеСтоликиУправлениеПоискомКонтекстноеМеню" id="63"/>
+								<ExtendedTooltip name="СвободныеСтоликиУправлениеПоискомРасширеннаяПодсказка" id="64"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="СвободныеСтоликиСтоликСсылка" id="65">
+									<DataPath>СвободныеСтолики.Столик</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СвободныеСтоликиСтоликСсылкаКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="СвободныеСтоликиСтоликСсылкаРасширеннаяПодсказка" id="67"/>
+								</InputField>
+								<InputField name="СвободныеСтоликиНаименование" id="68">
+									<DataPath>СвободныеСтолики.Наименование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СвободныеСтоликиНаименованиеКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="СвободныеСтоликиНаименованиеРасширеннаяПодсказка" id="70"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаЗанятыеСтолики" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Занятые столики</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа занятые столики</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаЗанятыеСтоликиРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<UsualGroup name="Группа2" id="114">
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="115"/>
+							<ChildItems>
+								<Button name="ПосадитьГостяПоБрони" id="105">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПосадитьГостяПоБрони</CommandName>
+									<ExtendedTooltip name="ПосадитьГостяПоБрониРасширеннаяПодсказка" id="106"/>
+								</Button>
+								<Button name="ПосадитьПоБрониРаньшеВремени" id="112">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПосадитьПоБрониРаньшеВремени</CommandName>
+									<ExtendedTooltip name="ПосадитьПоБрониРаньшеВремениРасширеннаяПодсказка" id="113"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ЗанятыеСтолики" id="71">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ЗанятыеСтолики</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗанятыеСтоликиКонтекстноеМеню" id="72"/>
+							<AutoCommandBar name="ЗанятыеСтоликиКоманднаяПанель" id="73"/>
+							<ExtendedTooltip name="ЗанятыеСтоликиРасширеннаяПодсказка" id="74"/>
+							<SearchStringAddition name="ЗанятыеСтоликиСтрокаПоиска" id="75">
+								<AdditionSource>
+									<Item>ЗанятыеСтолики</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗанятыеСтоликиСтрокаПоискаКонтекстноеМеню" id="76"/>
+								<ExtendedTooltip name="ЗанятыеСтоликиСтрокаПоискаРасширеннаяПодсказка" id="77"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗанятыеСтоликиСостояниеПросмотра" id="78">
+								<AdditionSource>
+									<Item>ЗанятыеСтолики</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗанятыеСтоликиСостояниеПросмотраКонтекстноеМеню" id="79"/>
+								<ExtendedTooltip name="ЗанятыеСтоликиСостояниеПросмотраРасширеннаяПодсказка" id="80"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗанятыеСтоликиУправлениеПоиском" id="81">
+								<AdditionSource>
+									<Item>ЗанятыеСтолики</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗанятыеСтоликиУправлениеПоискомКонтекстноеМеню" id="82"/>
+								<ExtendedTooltip name="ЗанятыеСтоликиУправлениеПоискомРасширеннаяПодсказка" id="83"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ЗанятыеСтоликиСтоликСсылка" id="84">
+									<DataPath>ЗанятыеСтолики.Столик</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиСтоликСсылкаКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиСтоликСсылкаРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<InputField name="ЗанятыеСтоликиНаименование" id="87">
+									<DataPath>ЗанятыеСтолики.Наименование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиНаименованиеКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиНаименованиеРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<InputField name="ЗанятыеСтоликиСостояние" id="90">
+									<DataPath>ЗанятыеСтолики.Состояние</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиСостояниеКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиСостояниеРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="ЗанятыеСтоликиВремяОсвобождения" id="93">
+									<DataPath>ЗанятыеСтолики.ВремяОсвобождения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиВремяОсвобожденияКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиВремяОсвобожденияРасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<InputField name="ЗанятыеСтоликиДокументОснование" id="96">
+									<DataPath>ЗанятыеСтолики.ДокументОснование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиДокументОснованиеКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиДокументОснованиеРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="ЗанятыеСтоликиКомментарий" id="109">
+									<DataPath>ЗанятыеСтолики.Комментарий</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЗанятыеСтоликиКомментарийКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ЗанятыеСтоликиКомментарийРасширеннаяПодсказка" id="111"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="Обновить" id="107">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Обновить</CommandName>
+			<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="108"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СвободныеСтолики" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Свободные столики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Столик" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Столик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Столики</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ЗанятыеСтолики" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Занятые столики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Столик" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Столик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Столики</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Состояние" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.СостоянияСтоликов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВремяОсвобождения" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время освобождения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДокументОснование" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ основание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.БроньСтолика</v8:Type>
+						<v8:Type>cfg:DocumentRef.СобытиеПоБрони</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Комментарий" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СостояниеЗабронирован" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние забронирован</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СостоянияСтоликов</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьБронь" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать бронь</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать бронь</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьБронь</Action>
+		</Command>
+		<Command name="ПосадитьГостяБезБрони" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить гостя без брони</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить гостя без брони</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосадитьГостяБезБрони</Action>
+		</Command>
+		<Command name="ПосадитьГостяПоБрони" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить гостя по брони</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить гостя по брони</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосадитьГостяПоБрони</Action>
+		</Command>
+		<Command name="Обновить" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="ПосадитьПоБрониРаньшеВремени" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить по брони раньше времени</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посадить по брони раньше времени</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосадитьПоБрониРаньшеВремени</Action>
+		</Command>
+	</Commands>
+</Form>

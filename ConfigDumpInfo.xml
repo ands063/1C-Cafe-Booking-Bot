@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Клиенты" id="3f4bb088-4b76-4dd1-8b53-b6fd97178bfd" configVersion="f03cdb0ec07c3448811da078fecd04b300000000">
+			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="32c2c569-2b61-4f55-b824-d8adc81907ea"/>
+		</Metadata>
+		<Metadata name="Catalog.Клиенты.Form.ФормаСписка" id="6ce7fc86-86c4-494a-81c0-e3488daebe1e" configVersion="8a7064103c8fc44fbb9be297ce05790700000000"/>
+		<Metadata name="Catalog.Клиенты.Form.ФормаСписка.Form" id="6ce7fc86-86c4-494a-81c0-e3488daebe1e.0" configVersion="1923945a6756c34993de9b4e39d5bbe100000000"/>
+		<Metadata name="Catalog.Клиенты.Form.ФормаЭлемента" id="d23260cc-4fcf-45d1-b72f-bcee23b99d18" configVersion="671bc1c858f2a946b114d1ee8e2d79bd00000000"/>
+		<Metadata name="Catalog.Клиенты.Form.ФормаЭлемента.Form" id="d23260cc-4fcf-45d1-b72f-bcee23b99d18.0" configVersion="e3880a55539a114fb106c8fd9dbd385b00000000"/>
+		<Metadata name="Catalog.Клиенты.ObjectModule" id="3f4bb088-4b76-4dd1-8b53-b6fd97178bfd.0" configVersion="4e97d8aa52e18c46ae23421f57b82b2400000000"/>
+		<Metadata name="Catalog.Столики" id="9bf84722-11cc-4384-a081-8df96d9da308" configVersion="689ebec9db696b44a582fdaa8ecc941500000000">
+			<Metadata name="Catalog.Столики.Attribute.КоличествоМест" id="c7b2af8f-cf02-47ac-b886-efee8567fef0"/>
+		</Metadata>
+		<Metadata name="CommonCommand.ОткрытьФормуАРМАдминистратора" id="0c75b2e7-fe1a-4cff-8e6e-5e62a5ff56dc" configVersion="d592eb436d326d418fedae7eb50d444600000000"/>
+		<Metadata name="CommonCommand.ОткрытьФормуАРМАдминистратора.CommandModule" id="0c75b2e7-fe1a-4cff-8e6e-5e62a5ff56dc.2" configVersion="445ab98ec2d7e14bac9b52177b72415f00000000"/>
+		<Metadata name="CommonForm.АРМАдминистратора" id="33ca4a2d-8eeb-4a3c-b70c-2342a0ad075a" configVersion="e16eb285061e7740a1546e45bd17c08e00000000"/>
+		<Metadata name="CommonForm.АРМАдминистратора.Form" id="33ca4a2d-8eeb-4a3c-b70c-2342a0ad075a.0" configVersion="cd29ebb7f0755f48b9e33463bce2055300000000"/>
+		<Metadata name="CommonModule.РаботаСБронямиСервер" id="152263dd-4050-4a73-90ca-28138aedebb3" configVersion="a15df737f56cdf4986183e623376c04c00000000"/>
+		<Metadata name="CommonModule.РаботаСБронямиСервер.Module" id="152263dd-4050-4a73-90ca-28138aedebb3.0" configVersion="2b906e4de3c69a4f874b58aa7a4f0b1400000000"/>
+		<Metadata name="CommonModule.УправлениеТелеграм" id="40529c04-0baa-4d35-ad51-feeb81f46779" configVersion="d3e834aa6f61bb4a8f26cd2a1e5e0c4900000000"/>
+		<Metadata name="CommonModule.УправлениеТелеграм.Module" id="40529c04-0baa-4d35-ad51-feeb81f46779.0" configVersion="8ffd458168a0bb4f8a8b6b6250201fe200000000"/>
+		<Metadata name="Configuration.Конфигурация" id="96b081d8-a5f8-48d2-9c10-0bf1c501da5d" configVersion="ee872fbe04eee04bb2cb5a93524b498700000000"/>
+		<Metadata name="Configuration.Конфигурация.ClientApplicationInterface" id="95891c69-5d78-4ab7-a37e-bfd5d50abda7.b" configVersion="dff614b08bc7dd46828cb017a4fb289200000000"/>
+		<Metadata name="Configuration.Конфигурация.MainSectionCommandInterface" id="95891c69-5d78-4ab7-a37e-bfd5d50abda7.9" configVersion="0e95211f385b0e458c64803028e5d80600000000"/>
+		<Metadata name="Document.БроньСтолика" id="a9209152-dc83-4594-a3db-284789771bf6" configVersion="4748fe362f7858478a4b8eac53f99c5100000000">
+			<Metadata name="Document.БроньСтолика.Attribute.Столик" id="0b9923d9-821c-4a7f-ba24-4a7f03ba5b77"/>
+			<Metadata name="Document.БроньСтолика.Attribute.КоличествоПерсон" id="102f8b65-f9b7-4e3f-a493-a4240c19e686"/>
+			<Metadata name="Document.БроньСтолика.Attribute.Комментарий" id="8470a199-86be-47ce-9e4f-2726d87300f4"/>
+			<Metadata name="Document.БроньСтолика.Attribute.НомерТелефона" id="a678eab3-5445-402b-8b0c-21aaff70e4a8"/>
+			<Metadata name="Document.БроньСтолика.Attribute.ВремяНачала" id="ff7f9f5b-a537-4092-adac-5a14d334735c"/>
+		</Metadata>
+		<Metadata name="Document.БроньСтолика.Form.ФормаДокумента" id="d104ac0f-532a-4a06-8314-80c945d87dff" configVersion="62d71b6289b3f04097dbf31098c596f800000000"/>
+		<Metadata name="Document.БроньСтолика.Form.ФормаДокумента.Form" id="d104ac0f-532a-4a06-8314-80c945d87dff.0" configVersion="6237155fefa68345935dee04cf2ed61600000000"/>
+		<Metadata name="Document.БроньСтолика.ObjectModule" id="a9209152-dc83-4594-a3db-284789771bf6.0" configVersion="b7146d26236f734b96452db71430d35300000000"/>
+		<Metadata name="Document.СобытиеПоБрони" id="e2cdaa63-ab55-4a46-b741-ad47d4ab1473" configVersion="81b95bf8568dc1428d8a59ad4b4270ea00000000">
+			<Metadata name="Document.СобытиеПоБрони.Attribute.ДокументОснование" id="2fe9110c-f225-4897-9e6f-b14703b321af"/>
+			<Metadata name="Document.СобытиеПоБрони.Attribute.Столик" id="6db22eae-6144-4d3e-b85a-a547d196277d"/>
+			<Metadata name="Document.СобытиеПоБрони.Attribute.Комментарий" id="7d250e6c-7572-457b-847c-280c6d34711a"/>
+		</Metadata>
+		<Metadata name="Document.СобытиеПоБрони.Form.ФормаДокумента" id="716c43f3-62d9-4d0c-bb5c-cd5368279687" configVersion="734dad2854aa1d42a9f3513091a3c51f00000000"/>
+		<Metadata name="Document.СобытиеПоБрони.Form.ФормаДокумента.Form" id="716c43f3-62d9-4d0c-bb5c-cd5368279687.0" configVersion="6f75d777d3a7fb4b9ff0fcca755f7c2900000000"/>
+		<Metadata name="Document.СобытиеПоБрони.ObjectModule" id="e2cdaa63-ab55-4a46-b741-ad47d4ab1473.0" configVersion="cb655d2972bb55489dc8540159ccf5d300000000"/>
+		<Metadata name="Enum.ВидыНастроекПодключений" id="54baf3e1-546f-4a4a-a345-e2271a9e03ba" configVersion="297f15fd551e414a8ab532bfd190ccd800000000">
+			<Metadata name="Enum.ВидыНастроекПодключений.EnumValue.ТокенЧатБота" id="3864a13a-7b53-4348-a925-f9e86268d8e1"/>
+			<Metadata name="Enum.ВидыНастроекПодключений.EnumValue.АдресAPI" id="d864be9b-7c7d-43d5-b684-6099a982f9f6"/>
+			<Metadata name="Enum.ВидыНастроекПодключений.EnumValue.ЧатID" id="f0e7c22d-2e89-4285-bc3b-72084350b468"/>
+		</Metadata>
+		<Metadata name="Enum.СостоянияСтоликов" id="9952498c-7bbc-4880-b69d-a414cb8bea62" configVersion="1896c8ebc17cc24b85005ed25c1b2fb500000000">
+			<Metadata name="Enum.СостоянияСтоликов.EnumValue.Занят" id="1019f60d-8c6b-4d0f-b34e-717111b07e0a"/>
+			<Metadata name="Enum.СостоянияСтоликов.EnumValue.Свободен" id="8c859e8f-df36-4876-8d13-b486391ac7ad"/>
+			<Metadata name="Enum.СостоянияСтоликов.EnumValue.Забронирован" id="d8fec1a3-dec4-4ade-981d-6c4c2eba6592"/>
+		</Metadata>
+		<Metadata name="HTTPService.TelegramBot" id="8b3fd562-4ec3-4329-b7ee-432912c87a13" configVersion="b2eb4a2c3c9c104aa95227067205504700000000">
+			<Metadata name="HTTPService.TelegramBot.URLTemplate.webhook.Method.Метод1" id="da039b9f-69d3-4b59-988c-85f5fef5ccce"/>
+			<Metadata name="HTTPService.TelegramBot.URLTemplate.webhook" id="fe64a2b7-f367-41cd-89ae-e38b257cb921"/>
+		</Metadata>
+		<Metadata name="HTTPService.TelegramBot.Module" id="8b3fd562-4ec3-4329-b7ee-432912c87a13.0" configVersion="39e078ae2f05c949b1f5d8d13a4fd7fa00000000"/>
+		<Metadata name="InformationRegister.ЗанятостьСтоликов" id="c1adad4f-0acb-4437-9c29-25fddc3b2c2a" configVersion="1200e408cf1c7f40b4758ac6927c272b00000000">
+			<Metadata name="InformationRegister.ЗанятостьСтоликов.Resource.ДокументОснование" id="2d480b6a-eea0-40cf-a247-ba5c0f110304"/>
+			<Metadata name="InformationRegister.ЗанятостьСтоликов.Dimension.Столик" id="55b44fe0-5c38-4285-8b86-ba08f020095a"/>
+			<Metadata name="InformationRegister.ЗанятостьСтоликов.Resource.ВремяОсвобождения" id="933de7c7-71dc-461b-a2d0-2ae7e22abc36"/>
+			<Metadata name="InformationRegister.ЗанятостьСтоликов.Resource.Комментарий" id="d3c24e64-a7ec-408d-b3c7-dcd7c338689f"/>
+			<Metadata name="InformationRegister.ЗанятостьСтоликов.Resource.Состояние" id="dd539e8f-5a95-4c28-b537-412fc1c655ef"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ЗанятостьСтоликов.Form.ФормаСписка" id="e7b7fa16-a679-4e3c-a945-7b7a9d5a9894" configVersion="d26e05b7abeb96459fc351a89bc81e7a00000000"/>
+		<Metadata name="InformationRegister.ЗанятостьСтоликов.Form.ФормаСписка.Form" id="e7b7fa16-a679-4e3c-a945-7b7a9d5a9894.0" configVersion="bb099376e7e7934ca87bb5a0619c5ba400000000"/>
+		<Metadata name="InformationRegister.НастройкиПодключений" id="ea75a45c-af0e-477b-a739-f60df7eb52aa" configVersion="3b0512b88a67bd47b370f127db84bcff00000000">
+			<Metadata name="InformationRegister.НастройкиПодключений.Dimension.Настройка" id="777e5fa3-b0c7-46ae-9d0c-68f7157a7d4b"/>
+			<Metadata name="InformationRegister.НастройкиПодключений.Resource.Значение" id="b56b8b9b-994a-401f-a68a-bca939b166e0"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="57e2a8c4-6f22-47cb-ac74-06b14924e876" configVersion="aea26737ed6f064a96f471d00689b1b500000000"/>
+		<Metadata name="ScheduledJob.АвтоматическаяОтменаБроней" id="026bf3ef-989d-4fa5-86f2-79d6e1c9b740" configVersion="e61dbf3e28f3764381e2c88730fff4fb00000000"/>
+		<Metadata name="ScheduledJob.АвтоматическаяОтменаБроней.Schedule" id="026bf3ef-989d-4fa5-86f2-79d6e1c9b740.0" configVersion="2ec3a5d1b807f841a476362bc4916dc100000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
